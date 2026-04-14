@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Currículo Interativo - Seu Nome</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        /* Reset básico */
+        * {margin:0; padding:0; box-sizing:border-box;}
+        body {
+            font-family: 'Roboto', sans-serif;
+            background-color: #f0f4f8;
+            color: #333;
+        }
+        .container {
+            max-width: 900px;
+            margin: 40px auto;
+            background: #fff;
+            border-radius: 12px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+            overflow: hidden;
+            display: flex;
+            flex-wrap: wrap;
+        }
+        /* Coluna esquerda */
+        .left {
+            flex: 1 1 35%;
+            background: #1e3c72;
+            background: linear-gradient(135deg, #1e3c72, #2a5298);
+            color: #fff;
+            padding: 30px 20px;
+        }
+        .left h1 {
+            font-size: 28px;
+            margin-bottom: 10px;
+        }
+        .left p {
+            margin-bottom: 8px;
+        }
+        .left a {
+            color: #fff;
+            text-decoration: none;
+        }
+        .section-title {
+            font-size: 18px;
+            margin-top: 30px;
+            margin-bottom: 10px;
+            border-bottom: 2px solid #fff;
+            display: inline-block;
+            padding-bottom: 3px;
+        }
+        .skills span {
+            display: block;
+            background: rgba(255,255,255,0.2);
+            border-radius: 8px;
+            margin-bottom: 10px;
+            overflow: hidden;
+        }
+        .skills span .skill-bar {
+            height: 10px;
+            width: 0;
+            background: #ffdd57;
+            border-radius: 8px;
+            animation: fillSkill 2s forwards;
+        }
+        @keyframes fillSkill {
+            to {width: var(--skill);}
+        }
+        /* Coluna direita */
+        .right {
+            flex: 1 1 65%;
+            padding: 30px;
+        }
+        .right h2 {
+            font-size: 22px;
+            color: #1e3c72;
+            margin-bottom: 10px;
+            border-bottom: 2px solid #1e3c72;
+            display: inline-block;
+            padding-bottom: 3px;
+        }
+        .experience, .education {
+            margin-bottom: 20px;
+        }
+        .experience h3, .education h3 {
+            font-size: 18px;
+            margin-bottom: 3px;
+        }
+        .experience p, .education p {
+            margin-bottom: 5px;
+            color: #555;
+        }
+        .summary p {
+            line-height: 1.6;
+            color: #555;
+        }
+        /* Responsividade */
+        @media (max-width: 768px) {
+            .container {
+                flex-direction: column;
+            }
+            .left, .right {
+                flex: 1 1 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Coluna esquerda -->
+        <div class="left">
+            <h1>Seu Nome</h1>
+            <p>Eloize Nunes</p>
+
+            <div class="section">
+                <h3 class="section-title">Contato</h3>
+                <p>Email: eloize.pacheco@escola.pr.gov.br</p>
+                <p>Telefone: 42 998566287</p>
+                <p>LinkedIn: <a href="#">linkedin.com/in/seunome</a></p>
+            </div>
+                <p>GitHub: <a href="#">github.com/eloizepacheco-ai
+            </div>
+        </div>
+
+        <!-- Coluna direita -->
+        <div class="right">
+            <div class="section summary">
+            </div>
+
+            <div class="section experience">
+                <h2>Experiência- nenuma</TIme></h2>
+                <div>
+                    <h3>ensino médio tecnico-desenvolvimento de sistemas </h3>
+                    <p>abr/2026 - Presente</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
